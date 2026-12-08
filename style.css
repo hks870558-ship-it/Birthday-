@@ -485,3 +485,38 @@ body {
   50% { transform: rotate(16deg); }
 }
 
+.tag-string {
+    display: block;
+    width: 2px;
+    height: 22px;
+    margin: 0 auto -2px;
+    background: #d79a6a;
+}
+
+.tag-card {
+    width: 96px;
+    padding: 10px 8px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #fff5f9 0%, #ffe0ed 100%);
+    border: 1px solid rgba(244, 154, 191, 0.7);
+    box-shadow: 0 10px 20px rgba(174, 42, 98, 0.18);
+    text-emphasis: center;
+}
+
+.tag-line1 {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #b42b64;
+    line-height: 1.1;
+}
+
+.tag-line2 {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #b42b64;
+    line-height: 1.1;
+}
