@@ -439,3 +439,12 @@ body {
     background: linear-gradient(145deg, #ff85b8 0%, #e43179 100%);
     box-shadow: 0 4px 10px rgba(168, 24, 84, 0.3);
 }
+
+.gift-body {
+    position: relative;
+    width: 245px;
+    height: 186px;
+    border-radius: 0 0 18px 18px;
+    background: linear-gradient(110deg, #ffeaf3 0%, #ffc8e0 55%, #f2a0c5 100%);
+    box-shadow: 0 22px 38px rgba(176, 36, 94, 0.22), inset 0 2px 8px rgba(255, 255, 255, 0.8);
+}
