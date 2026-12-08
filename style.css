@@ -397,3 +397,45 @@ body {
   background: linear-gradient(145deg, #ff9ac4 0%, #ff5498 55%, #d9266e 100%);
   box-shadow: 0 6px 14px rgba(196, 36, 102, 0.25), inset 0 3px 6px rgba(255, 255, 255, 0.7);
 }
+
+.loop-left {
+    left: 4px;
+    transform: rotate(-22deg);
+}
+
+.loop-right {
+    right: 4px;
+    transform: rotate(22deg);
+}
+
+.bow-tail{
+    position: absolute;
+    top: 28px;
+    width: 24px;
+    height: 46px;
+    background: linear-gradient(180deg, #ff5498 0%, #d4236a 100%);
+    border-radius: 0 0 10px 10px;
+    z-index: -1;
+}
+
+.tail-left {
+    left: 46px;
+    transform: rotate(18deg);
+}
+
+.tail-right {
+    right: 46px;
+    transform: rotate(-18deg);
+}
+
+.bow-knot {
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    transform: translate(-50%);
+    width: 28px;
+    height: 26px;
+    border-radius: 9px;
+    background: linear-gradient(145deg, #ff85b8 0%, #e43179 100%);
+    box-shadow: 0 4px 10px rgba(168, 24, 84, 0.3);
+}
