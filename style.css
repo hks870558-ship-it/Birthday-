@@ -448,3 +448,39 @@ body {
     background: linear-gradient(110deg, #ffeaf3 0%, #ffc8e0 55%, #f2a0c5 100%);
     box-shadow: 0 22px 38px rgba(176, 36, 94, 0.22), inset 0 2px 8px rgba(255, 255, 255, 0.8);
 }
+
+.ribbon-body-v {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 36px;
+  background: linear-gradient(90deg, #ff7eb3 0%, #ff4c94 50%, #df2c74 100%);
+}
+
+.ribbon-body-h {
+  position: absolute;
+  top: 52%;
+  left: 0;
+  right: 0;
+  height: 26px;
+  transform: translateY(-50%);
+  background: linear-gradient(180deg, #ff7eb3 0%, #ff4c94 55%, #d82870 100%);
+}
+
+/* Gift Tag */
+.gift-tag {
+    position: absolute;
+    right: 14px;
+    top: 24px;
+    z-index: 6;
+    transform: rotate(12deg);
+    transform-origin: top center;
+    animation: tagSwing 4s ease-in-out infinite;
+}
+
+@keyframes tagSwing {
+  0%, 100% { transform: rotate(12deg); }
+  50% { transform: rotate(16deg); }
+}
