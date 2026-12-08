@@ -805,3 +805,65 @@ body {
   margin-top: 2px;
   text-shadow: 0 2px 8px rgba(196, 48, 108, 0.25);
 }
+
+/* sub-selection */
+
+.sub-selection {
+    position: relative;
+    z-index: 5;
+    padding: 86px 28px;
+}
+
+.selection-inner {
+    max-width: 1060px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-kicker {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: #b42862;
+  margin-bottom: 6px;
+}
+
+.section-heading {
+  font-family: "Alex Brush", cursive;
+  font-size: clamp(2.6rem, 4.5vw, 3.8rem);
+  color: #b81d5c;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: var(--text-soft);
+    margin-bottom: 28px;
+}
+
+.wishes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.glass-card {
+  background: var(--glass-white);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1.5px solid var(--glass-border);
+  border-radius: 26px;
+  padding: 28px 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+.card-badge {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(255, 214, 232, 0.85);
+    color: #b51e5d;
+    font-size: 0.82rem;
+    font-size: 600;
+    margin-bottom: 14px;
+}
