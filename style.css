@@ -867,3 +867,190 @@ body {
     font-size: 600;
     margin-bottom: 14px;
 }
+
+.glass-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    color: #5b1834;
+}
+
+.glass-card p {
+    color: var(--text-soft);
+    line-height: 1.65;
+}
+
+/* Cake section */
+
+.cake-card {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.cake-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 0 22px;
+}
+
+.candle-row {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 6px;
+}
+
+.candle {
+  position: relative;
+  width: 14px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.wax {
+  width: 12px;
+  height: 30px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #fff5f9, #ff85b7);
+  box-shadow: 0 3px 8px rgba(184, 29, 92, 0.2);
+}
+
+.wick {
+  width: 2px;
+  height: 6px;
+  background: #47202f;
+}
+
+.flame {
+  width: 12px;
+  height: 18px;
+  border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+  background: radial-gradient(circle at 50% 70%, #fff7b2 15%, #ff9f1c 65%, #ff4d6d 100%);
+  box-shadow: 0 0 12px #ffb703, 0 0 22px rgba(255, 120, 160, 0.85);
+  animation: flicker 0.55s infinite alternate;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.candle.blown .flame {
+  opacity: 0;
+  transform: scale(0.2);
+  animation: none;
+}
+
+@keyframes flicker {
+  from { transform: scale(0.95) rotate(-3deg); }
+  to { transform: scale(1.08) rotate(3deg); }
+}
+
+.cake-tier-top {
+    width: 190px;
+    height: 54px;
+    border-radius: 16px 16px 8px 8px;
+    background: linear-gradient(180deg, #ffd4e6 0%, #ff8cb9 100%);
+    display: grid;
+    place-items: center;
+    font-family: "Great Vibes", cursive;
+    font-size: 1.45rem;
+    color: #9e144e;
+    box-shadow: inset 0 3px 6px rgba(255, 255, 255, 0.75);
+}
+
+.cake-tier-bottom {
+  width: 240px;
+  height: 64px;
+  border-radius: 10px 10px 18px 18px;
+  background: linear-gradient(180deg, #ff9ec7 0%, #f25a9b 100%);
+  box-shadow: 0 10px 20px rgba(184, 29, 92, 0.2);
+}
+
+.cake-plate {
+  width: 280px;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ffeef5, #ffffff, #ffe4ef);
+  margin-top: 4px;
+  box-shadow: 0 8px 16px rgba(184, 29, 92, 0.14);
+}
+
+.cake-status {
+  font-weight: 600;
+  color: #9e1f54;
+  margin-bottom: 14px;
+}
+
+.soft-btn {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(226, 58, 126, 0.35);
+  background: rgba(255, 255, 255, 0.85);
+  color: #b51e5d;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.soft-btn:hover {
+  background: #ffe0ed;
+}
+
+/* Letter Section */
+.letter-card {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: left;
+  padding: 36px 34px;
+}
+
+.letter-salutation {
+  font-family: "Great Vibes", cursive;
+  font-size: 2.2rem;
+  color: #b81d5c;
+  margin-bottom: 12px;
+}
+
+.letter-body {
+  font-size: 1.04rem;
+  line-height: 1.8;
+  color: #5b1834;
+  margin-bottom: 20px;
+}
+
+.letter-sign {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  color: #a42359;
+  text-align: right;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(74, 16, 42, 0.35);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 470px;
+  background: #fff7fb;
+  border-radius: 26px;
+  padding: 24px;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 24px 50px rgba(120, 18, 62, 0.28);
+}
