@@ -382,3 +382,119 @@ h1 em {
     text-align: center;
     font-size: 22px;
 }
+
+/* ENVELOPE */
+
+.envelope-wrap {
+    position: absolute;
+    z-index: 6;
+    bottom: 22%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+
+    color: #fff7ef;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    text-shadow: 0 2px 8px #62485d;
+}
+
+.envelope {
+    width: 82px;
+    height: 58px;
+    margin: auto;
+
+    display: grid;
+    place-items: center;
+
+    background: #fff2f3;
+    border: 2px solid #d9ad76;
+    border-radius: 5px;
+
+    box-shadow: 0 0 24px #fff4cf;
+    color: #c67c9b;
+    font-size: 25px;
+    animation: bob 2.5s ease-in-out infinite;
+}
+
+.scroll-cue {
+    position: absolute;
+    bottom: 25px;
+    left: 8%;
+    text-decoration: none;
+    color: #a47c91;
+    font-size: 11px;
+}
+
+/* MEMORIES */
+
+.memories-section h2,
+.letter-card h2,
+.surprise-section h2 {
+    color: #704b61;
+    font-size: clamp(38px, 5vw, 54px);
+    margin: 10px 0;
+}
+
+.section-intro {
+    color: #8c7481;
+    max-width: 550px;
+    margin: 0 auto 35px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.memory-card {
+    min-height: 230px;
+    padding: 35px 25px;
+
+    border: 1px solid #f0d5df;
+    border-radius: 22px;
+
+    background: #fffafc;
+    box-shadow: 0 14px 35px #b77e9620;
+
+    transition: transform 0.25;
+}
+
+.memory-card:hover {
+    transform: translateY(-8px) rotate(-1deg);
+}
+
+.memory-one {
+    background: linear-gradient(145deg, #fffafd, #f8e2ec);
+}
+
+.memory-two {
+    background: linear-gradient(145deg, #fffdf7, #f7eadc);
+}
+
+.memory-three {
+    background: linear-gradient(145deg, #fffafd, #eee7f8);
+}
+
+.memory-icon {
+    font-size: 38px;
+}
+
+.memory-card h3 {
+    font-size: 27px;
+    margin: 13px 0 4px;
+    color: #875a72;
+}
+
+.memory-card p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #927d89;
+}
+
+/* LETTER */
