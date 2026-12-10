@@ -1,334 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy Birthday Shraddha! ♡</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <canvas id="confettiCanvas"></canvas>
+  <div class="sky-glow"></div>
+  <div class="petal-layer" id="petalLayer"></div>
 
-  <!-- Top Navigation Bar -->
-  <header class="topbar-wrap">
-    <button class="brand-pill" id="brandBadge" title="Click to customize name & message">
-      <span class="brand-heart">♡</span>
-      <span id="navName">Shraddha</span>
-      <span class="brand-heart">♡</span>
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span>✿</span> Happy Birthday To You
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#memories">Memories</a>
+      <a href="#letter">Letter</a>
+      <a href="#surprise">Surprise</a>
+    </nav>
+    <button class="music-button" id="sparkleButton">
+      ✧ Sparkle
     </button>
 
-    <nav class="nav-pill" aria-label="Primary Navigation">
-      <a href="#home" class="nav-link active" data-section="home">
-        <span class="nav-icon">🏠</span>
-        <span>Home</span>
-      </a>
-      <a href="#wishes" class="nav-link" data-section="wishes">
-        <span class="nav-icon">❤️</span>
-        <span>Wishes</span>
-      </a>
-      <a href="#cake" class="nav-link" data-section="cake">
-        <span class="nav-icon">🎂</span>
-        <span>Cake</span>
-      </a>
-      <a href="#letter" class="nav-link" data-section="letter">
-        <span class="nav-icon">✉️</span>
-        <span>Letter</span>
-      </a>
-      <button class="nav-link nav-btn" id="openMoreBtn" type="button">
-        <span class="nav-icon">✨</span>
-        <span>More</span>
-      </button>
-    </nav>
   </header>
 
-  <!-- Front Page / Hero Section -->
-  <main id="home" class="hero-section">
-    <div class="ambient-glow glow-left"></div>
-    <div class="ambient-glow glow-right"></div>
-    <div class="ambient-glow glow-center"></div>
+  <!-- HOME SECTION -->
 
-    <!-- Hanging Star Garland & Twinkles -->
-    <div class="star-garland" aria-hidden="true">
-      <span class="star-drop d1">✦</span>
-      <span class="star-drop d2">✧</span>
-      <span class="star-drop d3">✦</span>
-      <span class="star-drop d4">✧</span>
-      <span class="star-drop d5">✦</span>
-      <span class="star-drop d6">✧</span>
-      <span class="star-drop d7">✦</span>
-      <span class="star-drop d8">✧</span>
-      <span class="star-drop d9">✦</span>
-      <span class="star-drop d10">✧</span>
-      <span class="star-drop d11">✦</span>
-      <span class="star-drop d12">✧</span>
-    </div>
+  <section class="hero-section" id="home">
 
-    <!-- Floating Balloons, Hearts & Butterflies -->
-    <div class="floating-decor" aria-hidden="true">
-      <div class="balloon b-top-left"></div>
-      <div class="balloon b-mid-left"></div>
-      <div class="balloon b-top-right"></div>
-      <div class="balloon b-mid-right"></div>
-      <div class="floating-heart h1">♥</div>
-      <div class="floating-heart h2">♥</div>
-      <div class="floating-heart h3">♥</div>
-      <div class="floating-heart h4">♥</div>
-      <div class="butterfly bf1">🦋</div>
-      <div class="butterfly bf2">🦋</div>
-    </div>
+    <div class="hero-copy">
 
-    <div class="hero-container">
-      <!-- Left Visual: Dreamy Pink Gift Box, Fairy Lights & Roses -->
-      <div class="hero-visual">
-        <div class="gift-stage" id="giftStage">
-          <div class="gift-halo"></div>
+      <p class="eyebrow">
+        A little magic, just for today
+      </p>
 
-          <div class="gift-box-3d">
-            <div class="gift-lid">
-              <div class="ribbon-lid-v"></div>
-              <div class="gift-bow">
-                <span class="bow-loop loop-left"></span>
-                <span class="bow-loop loop-right"></span>
-                <span class="bow-tail tail-left"></span>
-                <span class="bow-tail tail-right"></span>
-                <span class="bow-knot"></span>
-              </div>
-            </div>
+      <h1>
+        Once upon a time,
+        <br>
+        <em> it was your day.</em>
+      </h1>
+      
+      <p class="hero-text">
 
-            <div class="gift-body">
-              <div class="ribbon-body-v"></div>
-              <div class="ribbon-body-h"></div>
+        A garden full of wishes, a sky full of sparkle,
+        and a little surprise made to celebrate you.
+      </p>
 
-              <div class="gift-tag">
-                <span class="tag-string"></span>
-                <div class="tag-card">
-                  <span class="tag-line1">For</span>
-                  <span class="tag-line2"><span id="tagName">Shraddha</span> ♡</span>
-                </div>
-              </div>
-            </div>
-          </div>
+      <a href="#surprise" class="primary-button">
+        Open your surprise <span>♡</span>
+      </a>
 
-          <div class="fairy-lights" id="fairyLights" aria-hidden="true"></div>
-
-          <div class="rose-cluster rose-bottom-left" aria-hidden="true">
-            <div class="rose r1"></div>
-            <div class="rose r2"></div>
-            <div class="rose r3"></div>
-            <div class="blossom bl1"></div>
-            <div class="blossom bl2"></div>
-          </div>
-
-          <div class="rose-cluster rose-bottom-right" aria-hidden="true">
-            <div class="rose r4"></div>
-            <div class="rose r5"></div>
-            <div class="blossom bl3"></div>
-          </div>
-
-          <div class="fallen-petals" aria-hidden="true">
-            <span class="petal p1"></span>
-            <span class="petal p2"></span>
-            <span class="petal p3"></span>
-            <span class="petal p4"></span>
-            <span class="petal p5"></span>
-          </div>
-        </div>
+      <div class="tiny-note">
+        Made with a little extra magic ✨
       </div>
 
-      <!-- Right Content: Calligraphy Heading, Wish & CTA Button -->
-      <div class="hero-copy">
-        <div class="special-day-label">
-          <span class="label-line"></span>
-          <span>✦ A Special Day ✦</span>
-          <span class="label-line"></span>
-        </div>
-
-        <h1 class="hero-title">
-          <span class="title-line1">Happy Birthday</span>
-          <span class="title-line2">
-            <span id="heroName">Shraddha</span>!
-            <svg class="title-heart-swirl" viewBox="0 0 130 52" fill="none" aria-hidden="true">
-              <path
-                d="M6 26C18 22 25 14 34 14C42 14 46 21 46 28C46 38 33 45 24 45C15 45 10 38 12 29C15 17 31 8 48 14C62 19 74 30 92 31C106 32 117 28 126 24"
-                stroke="#d92d6f"
-                stroke-width="2.4"
-                stroke-linecap="round"
-              />
-            </svg>
-          </span>
-        </h1>
-
-        <p class="hero-subtext" id="heroSubtext">
-          May your life be filled with happiness,<br />
-          your dreams come true,<br />
-          and your smile never fades. ♡
-        </p>
-
-        <div class="cta-area">
-          <button class="surprise-btn" id="openSurpriseBtn" type="button">
-            <span class="btn-sparkle">✦</span>
-            <span class="btn-label">Open Your Surprise</span>
-            <span class="btn-gift">🎁</span>
-            <span class="btn-sparkle">✦</span>
-          </button>
-
-          <div class="magic-hint">
-            <svg class="hint-arrow" viewBox="0 0 46 44" fill="none" aria-hidden="true">
-              <path
-                d="M10 38C22 36 28 24 27 8M27 8L20 16M27 8L34 15"
-                stroke="#d83a76"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-            <span class="hint-text">Click to begin the magic ✨</span>
-          </div>
-        </div>
-      </div>
     </div>
 
-    <!-- Bottom Scroll Indicator -->
-    <a href="#wishes" class="scroll-indicator" aria-label="Scroll down to wishes">
-      <span class="mouse-outline">
-        <span class="mouse-wheel"></span>
-      </span>
-      <span class="scroll-chevrons">⌄</span>
+    <!-- FAIRY GARDEN -->
+
+    <div class="garden-art">
+
+      <div class="moon"></div>
+
+      <div class="castle">
+        <span>♜</span>
+        <span>♜</span>
+        <div class="castle-door"></div>
+      </div>
+      <div class="tree tree-left">
+        <i></i><i></i><i></i>
+      </div>
+
+      <div class="tree tree-left">
+        <i></i><i></i><i></i>
+      </div>
+
+
+      <div class="lantern lantern-one">✧</div>
+      <div class="lantern lantern-two">✧</div>
+
+      <div class="butterfly butterfly-one">🦋</div>
+      <div class="butterfly butterfly-two">🦋</div>
+
+      <div class="flower-bed">
+        🌷 🌸 🌼 🌹 🌸 🌷
+      </div>
+
+      <div class="envelope-wrap">
+
+        <div class="envelope">
+          <span>♡</span>
+        </div>
+
+        <p>A wish for you</p>
+
+      </div>
+
+    </div>
+
+    <a href="#memories" class="scroll-cue">
+      Scroll to explore
     </a>
-  </main>
 
-  <!-- Section 2: Wishes -->
-  <section id="wishes" class="sub-section">
-    <div class="section-inner">
-      <p class="section-kicker">✦ Heartfelt Notes ✦</p>
-      <h2 class="section-heading">Sweet Birthday Wishes</h2>
-
-      <div class="wishes-grid">
-        <article class="glass-card">
-          <div class="card-badge">🌸 Always Smiling</div>
-          <h3>Shine Every Single Day</h3>
-          <p>
-            May every morning bring fresh joy, gentle peace, and every reason for your bright smile to stay forever.
-          </p>
-        </article>
-
-        <article class="glass-card">
-          <div class="card-badge">🦋 Big Dreams</div>
-          <h3>Magic In Every Step</h3>
-          <p>
-            Here’s to chasing every dream with confidence and turning your sweetest wishes into reality.
-          </p>
-        </article>
-
-        <article class="glass-card">
-          <div class="card-badge">♡ Forever Bond</div>
-          <h3>Best Sister Moments</h3>
-          <p>
-            From silly laughs to endless support, life feels warmer and brighter simply because you’re in it.
-          </p>
-        </article>
-      </div>
-    </div>
   </section>
 
-  <!-- Section 3: Interactive Cake -->
-  <section id="cake" class="sub-section">
-    <div class="section-inner">
-      <p class="section-kicker">✦ Make A Wish ✦</p>
-      <h2 class="section-heading">Birthday Cake & Candles</h2>
-      <p class="section-subtitle">Tap any candle flame to blow it out and make a birthday wish!</p>
 
-      <div class="cake-card glass-card">
-        <div class="cake-stage">
-          <div class="candles-row" id="candlesRow">
-            <button class="candle" type="button" data-candle="1" aria-label="Blow out candle 1">
-              <span class="flame"></span>
-              <span class="wick"></span>
-              <span class="wax"></span>
-            </button>
-            <button class="candle" type="button" data-candle="2" aria-label="Blow out candle 2">
-              <span class="flame"></span>
-              <span class="wick"></span>
-              <span class="wax"></span>
-            </button>
-            <button class="candle" type="button" data-candle="3" aria-label="Blow out candle 3">
-              <span class="flame"></span>
-              <span class="wick"></span>
-              <span class="wax"></span>
-            </button>
-          </div>
+  <!-- MEMORIES SECTION -->
 
-          <div class="cake-tier-top">Happy Birthday ♡</div>
-          <div class="cake-tier-bottom"></div>
-          <div class="cake-plate"></div>
-        </div>
-
-        <p class="cake-status" id="cakeStatus">3 candles lit — tap a flame to make your wish ✨</p>
-        <button class="soft-btn" id="relightBtn" type="button">Relight Candles</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Section 4: Birthday Letter -->
-  <section id="letter" class="sub-section">
-    <div class="section-inner">
-      <p class="section-kicker">✦ Sealed With Love ✦</p>
-      <h2 class="section-heading">A Special Letter</h2>
-
-      <div class="letter-card glass-card">
-        <p class="letter-salutation">Dearest <span id="letterName">Shraddha</span>,</p>
-        <p class="letter-body" id="letterBody">
-          Happy Birthday! Wishing you a day full of warmth, laughter, pink roses, and all the happiness your heart can hold. Keep shining just the way you are—today is all about celebrating you.
-        </p>
-        <p class="letter-sign" id="letterSign">With lots of love & hugs ♡</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Customize / More Modal -->
-  <div class="modal-backdrop" id="customizeModal" hidden>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-head">
-        <h3 id="modalTitle">Customize Birthday Page ✨</h3>
-        <button class="close-btn" id="closeModalBtn" type="button" aria-label="Close modal">✕</button>
-      </div>
-
-      <form id="customizeForm" class="modal-form">
-        <label class="field-group">
-          <span>Birthday Person's Name</span>
-          <input type="text" id="inputName" maxlength="24" required />
-        </label>
-
-        <label class="field-group">
-          <span>Front Page Wish</span>
-          <textarea id="inputSubtext" rows="3" maxlength="180" required></textarea>
-        </label>
-
-        <label class="field-group">
-          <span>Letter Message</span>
-          <textarea id="inputLetter" rows="4" maxlength="450" required></textarea>
-        </label>
-
-        <label class="field-group">
-          <span>Sign-off</span>
-          <input type="text" id="inputSign" maxlength="60" required />
-        </label>
-
-        <div class="modal-actions">
-          <button type="button" class="soft-btn" id="playTuneBtn">🎵 Play Birthday Tune</button>
-          <button type="submit" class="surprise-btn modal-save-btn">Save Changes ♡</button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>
