@@ -1,0 +1,14 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0%;
+}
+
+:root {
+    --pink: #eaa9c3;
+    --deep-pink: #bd6f91;
+    --cream: #fffaf8;
+    --gold: #c69a55;
+    --ink: #594252;
+}
+}
