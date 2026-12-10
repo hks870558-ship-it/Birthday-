@@ -316,3 +316,69 @@ h1 em {
     top: 25px;
     left: -24px;
 }
+
+.tree i:nth-child(3) {
+    width: 58px;
+    height: 58px;
+    top: 35px;
+    right: -24px;
+}
+
+.tree-left {
+    left: 8%;
+    transform: scale(0.85);
+}
+
+.tree-right{
+    right: 7%;
+    transform: scale(0.95);
+}
+
+
+/* LANTERNS AND BUTTERFLIES */
+
+.lantern {
+    position: absolute;
+    z-index: 4;
+    color: #fff1c9;
+    font-size: 30px;
+    text-shadow: 0 0 20px #fff;
+    animation: bob 3s ease-in-out infinite;
+}
+
+.lantern-one  {
+    top: 28%;
+    left: 24%;
+}
+
+.lantern-two {
+    top: 42%;
+    right: 22%;
+    animation-delay: 1s;
+}
+
+.butterfly {
+    position: absolute;
+    z-index: 5;
+    font-size: 25px;
+    animation: flutter 6s ease-in-out infinite;
+}
+
+.butterfly-one {
+    top: 20%;
+    left: 52%;
+}
+
+.butterfly-two {
+    top: 54%;
+    left: 12%;
+}
+
+.flower-bed {
+    position: absolute;
+    z-index: 4;
+    bottom: 10;
+    width: 100%;
+    text-align: center;
+    font-size: 22px;
+}
