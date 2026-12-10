@@ -498,3 +498,49 @@ h1 em {
 }
 
 /* LETTER */
+
+.letter-section {
+    padding-top: 55px;
+    padding-bottom: 70px;
+
+}
+
+.letter-card {
+    max-width: 760px;
+    margin: auto;
+    padding: 55px 8%;
+
+    border-radius: 28px;
+    background: #fffaf7;
+    border: 1px solid #ecd7c1;
+
+    box-shadow: 0 20px 55px #a77b8d22;
+    position: relative;
+
+
+}
+
+.letter-flower {
+    color: var(--gold);
+    font-size: 32px;
+}
+
+.letter-card > p:not(.eyebrow):not(.letter-sign) {
+    color: #826c79;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.letter-sign {
+    color: var(--deep-pink);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-style: italic;
+}
+
+.outline-button {
+    background: transparent;
+    border: 1px solid #d9a9bc;
+    color: var(--deep-pink);
+    box-shadow: none;
+}
