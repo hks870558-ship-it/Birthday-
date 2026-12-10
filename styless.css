@@ -11,4 +11,60 @@
     --gold: #c69a55;
     --ink: #594252;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--ink);
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(
+        180deg,
+        #fff9fb,
+        #fbeaf1,
+        #fffaf7
+    );
+    overflow-x: hidden;
+}
+
+.sky-glow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+
+    background:
+        radial-gradient(circle at 15% 12%, #fff, transparent 28%),
+        radial-gradient(circle at 88% 34%, #f4c8d9, transparent 30%);
+}
+
+/* NAV BAR */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 17px 7%;
+
+    background: rgba(255, 250, 251, 0.82);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(198, 154, 85, 0.18);
+
+}
+
+.brand {
+    color: var(--deep-pink);
+    text-decoration: none;
+    font-family: "Cormorant Garamond", serif ;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.brand span {
+    color: var(--gold);
 }
