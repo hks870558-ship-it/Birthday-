@@ -118,3 +118,201 @@ body {
 h1, h2, h3 {
     font-family: "Cormorant Garamond", serif;
 }
+
+.hero {
+    min-height: 690px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    align-items: center;
+    gap: 35px;
+
+    text-align: left;
+    position: relative;
+    padding-top: 70px;
+}
+
+.hero-copy {
+    max-width: 550px;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: clamp(48px, 6vw, 78px);
+    line-height: 0.98;
+    font-weight: 600;
+    margin: 18px 0;
+    color: #704b61;
+}
+
+h1 em {
+    color: var(--deep-pink);
+    font-weight: 500;
+}
+
+.hero-text {
+    max-width: 440px;
+    line-height: 1.9;
+    color: #806b78;
+    font-size: 14px;
+}
+
+.primary-button,
+.outline-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+
+    border: 0;
+    border-radius: 40px;
+    padding: 14px 23px;
+    margin-top: 22px;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    background: linear-gradient(110deg, #d98eae, #bd7898);
+    color: white;
+
+    box-shadow: 0 10px 25px #d99ab64a;
+    font: inherit;
+    font-size: 12px;
+
+    transition: 0.25s;
+}
+
+.primary-button:hover,
+.outline-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px #d99ab675;
+}
+
+.tiny-note{
+    margin-top: 25px;
+    color: #b18b9e;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+}
+
+/* GARDEN ILLUSTRATION */
+
+.gareden-art {
+    min-height: 490px;
+    border-radius: 48% 48% 24px 24px;
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        180deg
+        #5f5679
+        #a17d9c 47%,
+        #e9b6c9
+    );
+    box-shadow: 0 25px 60px #9e6e8c38;
+    border: 7px solid #fff8f4;
+}
+
+.gareden-art::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 34%;
+    background: linear-gradient(0deg, #536d62, #8b9c79);
+    border-radius: 50% 50% 0 0 / 25% 25% 0 0;
+}
+
+.moon {
+    position: absolute;
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    background: #fff4d9;
+    top: 48px;
+    right: 22%;
+    box-shadow: 0 0 35px #fff16c;
+}
+
+.castle {
+    position: absolute;
+    z-index: 1;
+    bottom: 32%;
+    left: 38%;
+
+    width: 145px;
+    height: 145px;
+
+    background: #f8d9df;
+    border: 4px solid #e8b9c6;
+    border-radius: 55px 55px 4px 4px;
+
+    box-shadow: 0 0 35px #ffe9d6;
+    text-align: center;
+    color: #b67c98;
+    font-size: 32px;
+}
+
+.castle span:first-child{
+    position: absolute;
+    left: -19px;
+    top: -36px;
+}
+
+.castle span:nth-child(2) {
+    position: absolute;
+    right: -19px;
+    top: -36px;
+}
+
+.castle-door {
+    position: absolute;
+    bottom: 0;
+    left: 52px;
+    width: 40px;
+    height: 65px;
+    background: #aa718f;
+    border-radius: 25px 25px 0 0;
+}
+
+/* TREES */
+
+.tree {
+    position: absolute;
+    z-index: 2;
+    bottom: 27%;
+    width: 90%;
+    height: 180px;
+    border-radius: 65px solid #795c58;
+}
+
+.tree::before,
+.tree i {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: #e9a9c2;
+    box-shadow: 0 0 20px #ffdbe7;
+}
+
+.tree::before {
+    width: 65px;
+    height: 65px;
+    top: -45px;
+    left: 15px;
+}
+
+.tree i:nth-child(1) {
+    width: 65px;
+    height: 65px;
+    top: -45px;
+    left: 15px;
+}
+
+.tree i:nth-child(2) {
+    width: 55px;
+    height: 55px;
+    top: 25px;
+    left: -24px;
+}
