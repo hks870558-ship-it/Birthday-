@@ -1179,3 +1179,36 @@ body.lights-on .sky-glow {
         padding: 18px 10px;
     }
 }
+
+/* IMPORTANT CLASS FIXES */
+
+.hero-section {
+    position: relative;
+}
+
+.garden-art {
+    position: relative;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+.gift-message.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.suprise-section {
+    position: relative;
+}
