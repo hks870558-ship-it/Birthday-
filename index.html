@@ -29,10 +29,19 @@
       		<a href="#memories">Memories</a>
       		<a href="#letter">Letter</a>
       		<a href="#surprise">Surprise</a>
+			<a href="#lighting">Lighting</a>
+            <a href="#cake">Cake</a>
     	</nav>
     	<button class="music-button" id="sparkleButton">
      		✧ Sparkle
     	</button>
+		<button class="music-button" id="musicToggle">
+			♫ Music On
+		</button>
+
+		<audio id="birthdayMusic" loop>
+			<source src="birthday-music.mp3" type="audio/mpeg">
+		</audio>
 
   	</header>
 
@@ -115,6 +124,82 @@
     	</a>
 
   	</section>
+
+
+	<!-- MAGICAL LIGHTING SECTION -->
+	<section class="section celebration-extra" id="lighting">
+    	<p class="eyebrow">LET THE MAGIC BEGIN</p>
+    	<h2>Light Up The Fairy Garden ✨</h2>
+    	<p class="section-intro">
+        	Let's fill this magical garden with beautiful lights.
+    	</p>
+
+    	<div class="fairy-light-display" id="fairyLightDisplay">
+        	<span class="light-bulb">✧</span>
+        	<span class="light-bulb">✧</span>
+        	<span class="light-bulb">✧</span>
+        	<span class="light-bulb">✧</span>
+        	<span class="light-bulb">✧</span>
+        	<span class="light-bulb">✧</span>
+    	</div>
+
+    	<button class="primary-button" id="lightsButton">
+        	Turn On The Lights 💡
+    	</button>
+	</section>
+
+	<!-- BIRTHDAY CAKE SECTION -->
+	<section class="section cake-section" id="cake">
+    	<p class="eyebrow">A SWEET MOMENT</p>
+    	<h2>Make A Wish! 🎂</h2>
+    	<p class="section-intro">
+        	Light the candles, make a wish and celebrate your special day.
+    	</p>
+
+    	<div class="birthday-cake" id="birthdayCake">
+        	<div class="cake-candles">
+            	<div class="cake-candle"><span class="candle-flame"></span></div>
+            	<div class="cake-candle"><span class="candle-flame"></span></div>
+            	<div class="cake-candle"><span class="candle-flame"></span></div>
+        	</div>
+
+        	<div class="cake-top"></div>
+        		<div class="cake-layer">
+				<span>♡</span>
+				<span>✧</span>
+				<span>♡</span>
+        	</div>
+        	<div class="cake-plate"></div>
+    	</div>
+
+		<p class="cake-message" id="cakeMessage">
+			Three little candles, a thousand beautiful wishes! 💗
+		</p>
+
+		<div class="cake-actions">
+			<button class="primary-button" id="wishButton">
+				Make A Wish 🌟
+			</button>
+
+			<button class="outline-button" id="cutCakeButton">
+				Cut The Cake 🎂
+			</button>
+		</div>
+	</section>
+
+	<!-- BIRTHDAY CELEBRATION -->
+	<section class="section celebration-extra" id="birthdayCelebration">
+		<p class="eyebrow">TIME TO CELEBRATE</p>
+		<h2>Let The Magic Sparkle! 🎉</h2>
+		<p class="section-intro">
+			A little celebration for a wonderful person.
+		</p>
+
+		<button class="primary-button" id="celebrateButton">
+			Celebrate Now ✨
+		</button>
+	</section>
+
 
 
   	<!-- MEMORIES SECTION -->

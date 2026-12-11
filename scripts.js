@@ -251,3 +251,218 @@ document.addEventListener("keydown", event => {
     }
 
 });
+
+
+// =====================================
+// MAGICAL LIGHTING
+// =====================================
+
+const lightsButton = document.getElementById("lightsButton");
+
+if (lightsButton) {
+    lightsButton.addEventListener("click", () => {
+
+        document.body.classList.toggle("lights-on");
+
+        const isOn = document.body.classList.contains("lights-on");
+
+        lightsButton.textContent = isOn
+            ? "Turn Off The Lights 🌙"
+            : "Turn On The Lights 💡";
+
+        if (isOn) {
+            magicalSparkles(25);
+        }
+    });
+}
+
+
+// =====================================
+// BIRTHDAY CAKE - MAKE A WISH
+// =====================================
+
+const wishButton = document.getElementById("wishButton");
+const cakeMessage = document.getElementById("cakeMessage");
+const cakeCandles = document.querySelector(".cake-candles");
+
+let wishMade = false;
+
+if (wishButton) {
+    wishButton.addEventListener("click", () => {
+
+        if (wishMade) return;
+
+        wishMade = true;
+
+        cakeCandles.classList.add("blown");
+
+        cakeMessage.textContent =
+            "Your beautiful wish has been sent to the stars! 🌟💗";
+
+        wishButton.textContent = "Wish Made! 💖";
+
+        magicalSparkles(35);
+    });
+}
+
+
+// =====================================
+// CAKE CUTTING
+// =====================================
+
+const cutCakeButton = document.getElementById("cutCakeButton");
+const birthdayCake = document.getElementById("birthdayCake");
+
+let cakeCut = false;
+
+if (cutCakeButton) {
+    cutCakeButton.addEventListener("click", () => {
+
+        if (cakeCut) return;
+
+        cakeCut = true;
+
+        birthdayCake.classList.add("cake-sliced");
+
+        cakeMessage.textContent =
+            "The sweetest celebration begins! Happy Birthday! 🎂";
+
+        cutCakeButton.textContent = "Cake Cut! 💗";
+
+        magicalSparkles(55);
+    });
+}
+
+
+// =====================================
+// MAGICAL SPARKLES
+// =====================================
+
+function magicalSparkles(amount = 30) {
+
+    const symbols = ["✦", "✧", "♡", "❀", "✨", "🌸"];
+
+    for (let i = 0; i < amount; i++) {
+
+        const sparkle = document.createElement("span");
+
+        sparkle.className = "celebration-spark";
+
+        sparkle.textContent =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        sparkle.style.left = Math.random() * 100 + "vw";
+        sparkle.style.top = Math.random() * 80 + "vh";
+
+        sparkle.style.setProperty(
+            "--move-x",
+            (Math.random() * 200 - 100) + "px"
+        );
+
+        sparkle.style.setProperty(
+            "--move-y",
+            (Math.random() * 200 - 100) + "px"
+        );
+
+        document.body.appendChild(sparkle);
+
+        setTimeout(() => sparkle.remove(), 1600);
+    }
+}
+
+
+// =====================================
+// GRAND BIRTHDAY CELEBRATION
+// =====================================
+
+const celebrateButton =
+    document.getElementById("celebrateButton");
+
+if (celebrateButton) {
+
+    celebrateButton.addEventListener("click", () => {
+
+        burstConfetti();
+
+        magicalSparkles(80);
+
+        launchFireworks();
+
+        celebrateButton.textContent =
+            "Celebrating You! 🎉";
+    });
+}
+
+
+// =====================================
+// FIREWORKS
+// =====================================
+
+function launchFireworks() {
+
+    for (let i = 0; i < 10; i++) {
+
+        setTimeout(() => {
+
+            const firework = document.createElement("span");
+
+            firework.className = "firework-flash";
+
+            firework.style.left =
+                (10 + Math.random() * 80) + "vw";
+
+            firework.style.top =
+                (10 + Math.random() * 65) + "vh";
+
+            document.body.appendChild(firework);
+
+            setTimeout(() => firework.remove(), 1000);
+
+        }, i * 250);
+    }
+}
+
+
+// =====================================
+// BACKGROUND MUSIC
+// =====================================
+
+const birthdayMusic =
+    document.getElementById("birthdayMusic");
+
+const musicToggle =
+    document.getElementById("musicToggle");
+
+let musicIsPlaying = false;
+
+if (musicToggle && birthdayMusic) {
+
+    musicToggle.addEventListener("click", async () => {
+
+        if (!musicIsPlaying) {
+
+            try {
+
+                await birthdayMusic.play();
+
+                musicIsPlaying = true;
+
+                musicToggle.textContent = "♫ Music Off";
+
+            } catch (error) {
+
+                musicToggle.textContent =
+                    "Music unavailable";
+
+            }
+
+        } else {
+
+            birthdayMusic.pause();
+
+            musicIsPlaying = false;
+
+            musicToggle.textContent = "♫ Music On";
+        }
+    });
+}

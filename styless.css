@@ -865,3 +865,317 @@ footer {
         padding: 40px 25px;
     }
 }
+
+/* ===== FIXES FOR ORIGINAL HTML CLASS NAMES ===== */
+
+.hero-section {
+    min-height: 690px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    text-align: left;
+    position: relative;
+    padding: 70px 8% 80px;
+}
+
+.garden-art {
+    min-height: 490px;
+    border-radius: 48% 48% 24px 24px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(180deg, #5f5679, #a17d9c 47%, #e9b6c9);
+    box-shadow: 0 25px 60px #9e6e8c38;
+    border: 7px solid #fff8f4;
+}
+
+.nav-links {
+    display: flex;
+    gap: 27px;
+}
+
+.nav-links a {
+    color: #795c6c;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.nav-links a:hover {
+    color: var(--deep-pink);
+}
+
+.suprise-section {
+    background: linear-gradient(
+        180deg,
+        transparent,
+        #f8e7ee 45%,
+        transparent
+    );
+}
+
+/* ===== MAGICAL LIGHTING ===== */
+
+.celebration-extra,
+.cake-section {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, #fffafc, #f9e7ef);
+}
+
+.fairy-light-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(15px, 4vw, 35px);
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 50px;
+    background: #fff7fa;
+    border: 1px solid #efd5df;
+}
+
+.light-bulb {
+    color: #c9a16b;
+    font-size: 30px;
+    transition: 0.5s;
+}
+
+body.lights-on .light-bulb {
+    color: #ffe08b;
+    text-shadow: 0 0 8px #ffdf85, 0 0 22px #f5b94f;
+    animation: bulbGlow 1.2s infinite alternate;
+}
+
+body.lights-on .sky-glow {
+    background:
+        radial-gradient(circle at 15% 12%, #fff9d9, transparent 30%),
+        radial-gradient(circle at 88% 34%, #f4c8d9, transparent 30%),
+        radial-gradient(circle at 50% 80%, #ffe6a8, transparent 40%);
+}
+
+@keyframes bulbGlow {
+    from {
+        opacity: 0.55;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+/* ===== BIRTHDAY CAKE ===== */
+
+.birthday-cake {
+    width: 260px;
+    height: 230px;
+    position: relative;
+    margin: 45px auto 20px;
+}
+
+.cake-layer {
+    position: absolute;
+    bottom: 35px;
+    left: 15px;
+    width: 230px;
+    height: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: linear-gradient(145deg, #f6c1d5, #dc87ad);
+    border-radius: 15px 15px 25px 25px;
+    border-bottom: 10px solid #c87599;
+    box-shadow: 0 12px 22px #b96c9130;
+    color: #fff7e8;
+    font-size: 25px;
+    transition: 0.6s;
+}
+
+.cake-top {
+    position: absolute;
+    z-index: 2;
+    bottom: 125px;
+    left: 15px;
+    width: 230px;
+    height: 38px;
+    background: #fff0f4;
+    border: 4px solid #eab4c9;
+    border-radius: 50%;
+}
+
+.cake-plate {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    width: 260px;
+    height: 27px;
+    background: #fffaf7;
+    border: 3px solid #e4c7d1;
+    border-radius: 50%;
+    box-shadow: 0 7px 15px #b96c9125;
+}
+
+.cake-candles {
+    position: absolute;
+    z-index: 4;
+    top: 35px;
+    left: 72px;
+    display: flex;
+    gap: 22px;
+}
+
+.cake-candle {
+    width: 11px;
+    height: 65px;
+    position: relative;
+    border-radius: 4px;
+    background: repeating-linear-gradient(
+        45deg,
+        #fff,
+        #fff 5px,
+        #e99cba 5px,
+        #e99cba 10px
+    );
+}
+
+.candle-flame {
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 12px;
+    height: 19px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    background: #ffbd50;
+    box-shadow: 0 0 12px #ffbd50, 0 0 22px #ffd27a;
+    animation: candleFlicker 0.6s infinite alternate;
+}
+
+@keyframes candleFlicker {
+    from { transform: rotate(-45deg) scale(1); }
+    to { transform: rotate(-40deg) scale(0.8); }
+}
+
+.cake-candles.blown .candle-flame {
+    display: none;
+}
+
+.cake-message {
+    min-height: 30px;
+    color: #a15f80;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.cake-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cake-sliced .cake-layer {
+    transform: perspective(300px) rotateX(-12deg) scale(0.96);
+    filter: brightness(1.08);
+}
+
+.cake-sliced .cake-top {
+    transform: scaleX(0.95);
+}
+
+/* ===== CELEBRATION EFFECTS ===== */
+
+.celebration-spark {
+    position: fixed;
+    z-index: 100;
+    pointer-events: none;
+    font-size: 22px;
+    animation: celebrationBurst 1.5s ease-out forwards;
+}
+
+@keyframes celebrationBurst {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.5) rotate(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--move-x), var(--move-y))
+            scale(1.5) rotate(240deg);
+    }
+}
+
+.firework-flash {
+    position: fixed;
+    z-index: 99;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: #ffe29a;
+    box-shadow: 0 0 15px 8px #f6b7d1;
+    animation: fireworkFlash 900ms ease-out forwards;
+}
+
+@keyframes fireworkFlash {
+    0% {
+        opacity: 1;
+        transform: scale(0.3);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(10);
+    }
+}
+
+/* ===== RESPONSIVE ADDITIONS ===== */
+
+@media (max-width: 800px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 65px 7% 80px;
+    }
+
+    .hero-section .hero-copy {
+        margin: auto;
+    }
+
+    .garden-art {
+        width: 100%;
+        min-height: 420px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 63px;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        background: #fff9fb;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+}
+
+@media (max-width: 430px) {
+    .garden-art {
+        min-height: 360px;
+    }
+
+    .birthday-cake {
+        transform: scale(0.9);
+    }
+
+    .fairy-light-display {
+        gap: 13px;
+        padding: 18px 10px;
+    }
+}
