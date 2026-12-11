@@ -565,3 +565,79 @@ h1 em {
     cursor: pointer;
     transition: transform 0.3s;
 }
+
+.gift-box:hover{
+    transform: translateY(-7px) rotate(-3deg);
+}
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+
+    width: 104px;
+    height: 75px;
+
+    border-radius: 8px;
+    background: linear-gradient(120deg, #d98eae, #b96c91);
+
+    box-shadow: 0 12px 25px #b96c9140;
+}
+
+.gift-body ::after {
+    content: "";
+    position: absolute;
+    left: 44px;
+    top: 0;
+    width: 17px;
+    height: 100%;
+    background: #f7d89b;
+    
+}
+
+.gift-lid {
+    position: absolute;
+    z-index: 2;
+    top: 30px;
+    left: 0;
+
+    width: 120px;
+    height: 23px;
+
+    border-radius: 6px;
+    background: #e7a8c1;
+    transition: transform 0.5s;
+}
+
+.gift-bow {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    left: 41px;
+    font-size: 39px;
+}
+
+.gift-box.open .gift-lid {
+    transform: translate(18px, -30px) rotate(18deg);
+}
+
+.gift-box.open .gift-bow {
+    transform: translate(18px, -30px) rotate(18deg);
+}
+
+.gift-message {
+    max-width: 500px;
+    margin: 20px auto 0;
+    color: #a15f80;
+    line-height: 1.8;
+
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.5s;
+}
+
+.gift-message-show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
