@@ -538,10 +538,30 @@ h1 em {
     font-style: italic;
 }
 
-
 .outline-button {
     background: transparent;
     border: 1px solid #d9a9bc;
     color: var(--deep-pink);
     box-shadow: none;
+}
+
+
+/* SURPRISE GIFT */
+
+.surprise-section{
+    background: linear-gradient(
+        180deg,
+        transparent,
+        #f8e7ee 45%,
+        transparent
+    );
+}
+
+.gift-box {
+    width: 120px;
+    height: 115px;
+    position: relative;
+    margin: 45px auto 15px;
+    cursor: pointer;
+    transition: transform 0.3s;
 }
