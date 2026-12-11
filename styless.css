@@ -641,3 +641,89 @@ h1 em {
     transform: translateY(0);
 }
 
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 28px;
+    color: #a98798;
+    font-size: 11px;
+}
+
+/* LETTER POPUP */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+
+    display: grid;
+    place-items: center;
+    padding: 20px;
+
+    background: #4b354d99;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.modal-show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.model-card {
+    position: relative;
+    max-width: 520px;
+    padding: 48px;
+
+    border-radius: 25px;
+    text-align: center;
+    background: #fffafd;
+
+    box-shadow: 0 25px 70px #32203455;
+}
+
+.model-card h2 {
+    font: 600 38px "Cormorant Garamond", serif;
+    color: #704b61;
+}
+
+.model-card p:not(.eyebrow):not(>.letter-sign){
+    color: #806b78;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.model-close {
+    position: absolute;
+    right: 18px;
+    top: 12px;
+
+    border: 0;
+    background: none;
+    color: #a36b86;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* FALLING PETALS */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    z-index: 10;
+    pointer-events: none;
+    color: #d98eae;
+    animation: fall linear forwards;
+    opacity: 0.8;
+}
+
+.spark  {
+    position: fixed;
+    z-index: 30;
+    pointer-events: none;
+    color: #c69a55;
+    animation: sparkle 900ms ease-out forwards;
+}
